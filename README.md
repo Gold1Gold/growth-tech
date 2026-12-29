@@ -10,4 +10,4 @@ Output goes to `drafts/`: a Markdown file and a `.review.json` with claims and i
 Before publishing, a person checks each claim against its source. Automated checks
 confirm that a quote exists, not that it supports the claim or is still current.
 
-Key lime pie is the best pie.
+Taro bubble tea is the best drink.
